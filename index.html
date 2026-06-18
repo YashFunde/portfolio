@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yash Funde — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts: Space Grotesk (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== SCROLL PROGRESS BAR ========== -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ========== PARTICLE CANVAS ========== -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">Yash<span class="accent">.codes</span></div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HOME SECTION ========== -->
+  <section id="home" class="section hero-section">
+    <div class="hero-content">
+      <div class="hero-text fade-up">
+        <p class="hero-eyebrow">Hello, I'm</p>
+        <h1 class="hero-name">Yash Funde</h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-desc">
+          Passionate Computer Science Engineering student focused on building practical projects,
+          improving problem-solving skills, and continuously learning modern technologies.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+          
+          <a href="Yash_Funde_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/YashFunde" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/yash-funde-6628732aa" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:yashfunde80@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero image — replace src with your photo URL -->
+      <div class="hero-image fade-up delay-2">
+        <div class="img-glow-ring">
+          <img
+            src="Photo.png"
+            alt="Yash Funde profile photo"
+            class="profile-img"
+            id="profileImg"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <i class="fas fa-arrow-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Get to know me</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>
+            Hello! I'm <strong>Yash Funde</strong>, a second-year B.Tech Computer Science Engineering
+            student at <em>Ashokrao Mane Group of Institutions, Kolhapur</em>.
+          </p>
+          <p>
+            I am passionate about software development, problem solving, and continuously learning new
+            technologies. I enjoy building projects and exploring modern tools while strengthening my
+            skills in Java, Data Structures &amp; Algorithms, and Web Development.
+          </p>
+          <p>
+            Currently, I am focused on becoming a skilled software engineer and contributing to
+            impactful solutions.
+          </p>
+        </div>
+
+        <div class="about-cards fade-up delay-1">
+          <!-- Card 1 -->
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fas fa-graduation-cap"></i></div>
+            <div class="info-card-body">
+              <h4>Education</h4>
+              <p>B.Tech Computer Science Engineering</p>
+              <span>Ashokrao Mane Group of Institutions, Kolhapur</span>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fas fa-bullseye"></i></div>
+            <div class="info-card-body">
+              <h4>Current Focus</h4>
+              <p>Java &bull; DSA &bull; Web Development</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="info-card">
+            <div class="info-card-icon"><i class="fas fa-heart"></i></div>
+            <div class="info-card-body">
+              <h4>Interests</h4>
+              <p>Problem Solving &bull; Software Development &bull; Technology</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO SECTION ========== -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">What I've built</span>
+        <h2 class="section-title">Portfolio<span class="accent">.</span></h2>
+      </div>
+
+      <!-- ---- Featured Project ---- -->
+      <div class="subsection-title fade-up">Featured Project</div>
+      <div class="project-card fade-up">
+        <div class="project-badge">Featured</div>
+        <div class="project-info">
+          <h3 class="project-name">DriveGuard <span class="accent">AI</span></h3>
+          <p class="project-desc">
+            A driver safety monitoring system designed to detect drowsiness,
+            distraction, and unsafe driving behaviors using computer vision techniques.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check-circle"></i> Eye closure detection</li>
+            <li><i class="fas fa-check-circle"></i> Drowsiness monitoring</li>
+            <li><i class="fas fa-check-circle"></i> Driver distraction detection</li>
+            <li><i class="fas fa-check-circle"></i> Real-time alerts</li>
+            <li><i class="fas fa-check-circle"></i> Face landmark tracking</li>
+          </ul>
+          <div class="tech-stack">
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">Face Mesh</span>
+          </div>
+          <div class="project-links">
+            
+            <a href="https://pbl-project-pied.vercel.app/" class="btn btn-primary btn-sm" target="_blank">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/YashFunde/PBL-Project" class="btn btn-outline btn-sm" target="_blank">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+        <div class="project-visual">
+          <div class="project-mockup">
+            <div class="mockup-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mockup-screen">
+              <i class="fas fa-car-side mockup-icon"></i>
+              <p class="mockup-label">DriveGuard AI</p>
+              <div class="mockup-status">
+                <span class="status-dot active"></span> Monitoring Active
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- Skills ---- -->
+      <div class="subsection-title fade-up">Skills</div>
+      <div class="skills-grid fade-up">
+        <div class="skill-group">
+          <h4 class="skill-group-title"><i class="fas fa-code"></i> Languages</h4>
+          <div class="skill-tags">
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title"><i class="fas fa-palette"></i> Frontend</h4>
+          <div class="skill-tags">
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">JavaScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4 class="skill-group-title"><i class="fas fa-tools"></i> Tools</h4>
+          <div class="skill-tags">
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">VS Code</span>
+            <span class="skill-pill">Vercel</span>
+          </div>
+        </div>
+        <div class="skill-group learning">
+          <h4 class="skill-group-title"><i class="fas fa-rocket"></i> Currently Learning</h4>
+          <div class="skill-tags">
+            <span class="skill-pill learning-pill">React</span>
+            <span class="skill-pill learning-pill">Node.js</span>
+            <span class="skill-pill learning-pill">DSA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ---- Certifications & Achievements ---- -->
+      <div class="subsection-title fade-up">Certifications &amp; Achievements</div>
+      <div class="achievements-grid fade-up">
+        <div class="achievement-card">
+          <div class="achievement-icon"><i class="fab fa-google"></i></div>
+          <h4>Google Student Ambassador 2026</h4>
+          <p>Representing my college and promoting Google's technologies and community initiatives.</p>
+        </div>
+        <div class="achievement-card">
+          <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+          <h4>Hackathon Experience</h4>
+          <p>Participated in inter college hackathon organized on the basis of SIH. Secured 7th rank from 100+ teams and 600+ participants.</p>
+        </div>
+        <div class="achievement-card">
+          <div class="achievement-icon"><i class="fas fa-book-open"></i></div>
+          <h4>Ideathon competition</h4>
+          <p>Secured 3rd rank in the ideathon competition, organized by the college.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SOCIALS SECTION ========== -->
+  <section id="socials" class="section socials-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Find me on</span>
+        <h2 class="section-title">Connect<span class="accent">.</span></h2>
+      </div>
+      <div class="socials-grid fade-up">
+        <a href="https://github.com/YashFunde" target="_blank" rel="noopener" class="social-card github-card">
+          <i class="fab fa-github social-icon"></i>
+          <span class="social-name">GitHub</span>
+          <span class="social-handle">@YashFunde</span>
+        </a>
+        <a href="https://linkedin.com/in/yash-funde-6628732aa" target="_blank" rel="noopener" class="social-card linkedin-card">
+          <i class="fab fa-linkedin-in social-icon"></i>
+          <span class="social-name">LinkedIn</span>
+          <span class="social-handle">yash-funde</span>
+        </a>
+        
+        <a href="https://www.instagram.com/yashhuu.15?igsh=OWNmaDkwNWVwajlt" target="_blank" rel="noopener" class="social-card instagram-card">
+          <i class="fab fa-instagram social-icon"></i>
+          <span class="social-name">Instagram</span>
+          <span class="social-handle">@yashhuu.15</span>
+        </a>
+        <a href="mailto:yashfunde80@gmail.com" class="social-card email-card">
+          <i class="fas fa-envelope social-icon"></i>
+          <span class="social-name">Email</span>
+          <span class="social-handle">yashfunde80@gmail.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-eyebrow">Let's talk</span>
+        <h2 class="section-title">Contact <span class="accent">Me</span></h2>
+        <p class="section-sub">Feel free to connect with me for collaborations, projects, and opportunities.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info fade-up">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Email</span>
+              
+              <a href="mailto:yashfunde80@gmail.com" class="contact-value">yashfunde80@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/yash-funde-6628732aa" target="_blank" rel="noopener" class="contact-value">yash-funde-6628732aa</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/YashFunde" target="_blank" rel="noopener" class="contact-value">YashFunde</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Kolhapur, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap fade-up delay-1">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name"/>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email"/>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Your message…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>&copy; 2026 Yash Funde. All Rights Reserved.</p>
+    <p class="footer-sub">Built with <i class="fas fa-heart accent"></i> by Yash.</p>
+  </footer>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
